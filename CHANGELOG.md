@@ -1,3 +1,10 @@
+## [1.0.16](https://github.com/rvagg/ghusers/compare/v1.0.15...v1.0.16) (2026-12-02)
+
+### Trivial Changes
+
+* **deps-dev:** bump semantic-release from 25.0.9 to 26.0.1 ([#24](https://github.com/rvagg/ghusers/issues/24)) ([21df515](https://github.com/rvagg/ghusers/commit/21df51535c02f629af2cb8c15607608c255b21fa))
+* **deps:** bump the github-actions-minor-patch group with 2 updates ([#23](https://github.com/rvagg/ghusers/issues/23)) ([2b230f8](https://github.com/rvagg/ghusers/commit/2b230f8f0750e7b90b785a31615212e1d46ae577))
+
 ## [1.0.15](https://github.com/rvagg/ghusers/compare/v1.0.14...v1.0.15) (2026-11-04)
 
 ### Trivial Changes
